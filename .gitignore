@@ -1,0 +1,9 @@
+# Sponsor data and anything derived at customer level stays out of the repo
+*.csv
+*.sqlite
+*.db
+*.parquet
+analysis/outputs/
+data/
+__pycache__/
+.DS_Store
